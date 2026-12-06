@@ -4,8 +4,8 @@ Ngekos Yuk merupakan website berbasis web yang dirancang untuk membantu pengelol
 
 ## Link Hosting
 
-- **Frontend:** `https://ISI-LINK-FRONTEND.vercel.app`
-- **Backend (API):** `https://ISI-LINK-BACKEND.onrender.com/api`
+- **Frontend:** `https://ngekos-yuk-project-lab-pemweb-bd.vercel.app/`
+- **Backend (API):** `https://adventurous-truth-production-5629d1ea.up.railway.app/api/rooms`
 
 ## Teknologi yang Digunakan
 
